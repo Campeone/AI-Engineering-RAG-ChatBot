@@ -1,2 +1,4 @@
 .env
-Vectorstore/
+Vectorstore/ 
+__pycache__/
+*.pyc 
